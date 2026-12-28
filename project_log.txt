@@ -1,0 +1,34 @@
+# Emerging Technologies – Week 1 Project Log
+
+## Student Details
+Name: G JARUL
+Department: AI & Data Science
+Week: 1
+
+## Day 1 – Computing and Digital Safety
+Reviewed basic computing concepts and digital safety practices.
+
+## Day 2 – Tool Readiness
+Checked the operating system and available command-line tools.
+
+## Day 3 – Hardware and Operating Systems
+Learning areas:
+- CPU
+- RAM
+- Storage
+- Input and output devices
+- Operating system responsibilities
+
+## Day 4 – Command-Line Practice
+Commands to practise:
+- cd
+- dir
+- mkdir
+- type
+- hostname
+
+## Day 5 – Baseline Results
+Project log created to document computing fundamentals, digital safety and command-line learning.
+
+## Learning Outcome
+Developed foundational awareness of computer systems, operating systems, file management and safe digital practices.

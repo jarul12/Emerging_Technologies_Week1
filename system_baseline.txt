@@ -1,0 +1,29 @@
+# Computer Hardware and Operating System Baseline
+
+## 1. Hardware Components
+
+CPU: Central Processing Unit – Executes instructions and processes data.
+
+RAM: Random Access Memory – Temporarily stores data used by running programs.
+
+Storage: SSD or HDD – Permanently stores files, applications and the operating system.
+
+Input Devices: Keyboard, mouse and webcam.
+
+Output Devices: Monitor, speakers and printer.
+
+## 2. Operating System
+
+The operating system manages computer hardware, software, memory, files and running processes.
+
+## 3. Digital Safety
+
+- Use strong and unique passwords.
+- Avoid downloading files from unknown sources.
+- Do not share authentication credentials.
+- Keep operating systems and applications updated.
+- Check website addresses before entering personal information.
+
+## 4. Learning Outcome
+
+Understood the basic roles of computer hardware, operating systems, file management and digital safety.
